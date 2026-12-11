@@ -1,0 +1,17 @@
+{
+  "name": "project-mika-workspace",
+  "private": true,
+  "version": "0.3.0",
+  "description": "PROJECT MIKA — Milestone 03: Intelligence Core (Managed AI Backend + Memory + Voice + 2D Companion Frontend)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "test:backend": "npm --prefix backend test",
+    "test:assets": "python3 tests/verify_assets.py",
+    "test": "npm run test:backend && npm run test:assets",
+    "android:sync": "npm --prefix frontend run android:sync"
+  }
+}

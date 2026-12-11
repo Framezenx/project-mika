@@ -1,0 +1,28 @@
+{
+  "name": "mika-backend",
+  "private": true,
+  "version": "0.3.0",
+  "description": "PROJECT MIKA — Managed AI Backend API (Zero User API Keys, Auth, Memory, Streaming, Rate Limiting)",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/backend/src/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test ../tests/backend/intelligence_core.test.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "@types/sql.js": "^1.4.9",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

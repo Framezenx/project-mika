@@ -1,0 +1,55 @@
+{
+  "project": "PROJECT MIKA",
+  "milestone": "02",
+  "character": "Mika",
+  "creator": "Venkat",
+  "psd_source": "live2d/MIKA_Layered_Cubism5.psd",
+  "canvas": { "width": 736, "height": 1226, "recommended_production_upscale": "2400x4000" },
+  "rigging_status": "PREPARED_FOR_CUBISM_EDITOR_NOT_YET_RIGGED",
+  "parameters": {
+    "head": ["ParamAngleX", "ParamAngleY", "ParamAngleZ"],
+    "body": ["ParamBodyAngleX", "ParamBodyAngleY", "ParamBodyAngleZ", "ParamBreath"],
+    "eyes": ["ParamEyeLOpen", "ParamEyeROpen", "ParamEyeLSmile", "ParamEyeRSmile", "ParamEyeBallX", "ParamEyeBallY"],
+    "eyebrows": ["ParamBrowLY", "ParamBrowRY", "ParamBrowLAngle", "ParamBrowRAngle"],
+    "mouth": ["ParamMouthOpenY", "ParamMouthForm"],
+    "physics_and_gestures": ["ParamHairFront", "ParamHairSide", "ParamHairBack", "ParamAccessoryStrap", "ParamHandL", "ParamHandR", "ParamCheek"]
+  },
+  "deformer_hierarchy": {
+    "Root_Body_Rotation": {
+      "children": [
+        "Deformer_Legs_Socks",
+        "Deformer_Skirt_Physics",
+        "Deformer_Torso_Breath",
+        "Deformer_Arm_Right_Shoulder",
+        "Deformer_Arm_Left_Shoulder",
+        "Deformer_Crossbody_Strap",
+        "Deformer_Neck_Rotation"
+      ]
+    },
+    "Deformer_Neck_Rotation": {
+      "children": [
+        "Deformer_Head_XY",
+        "Deformer_Hair_Back_Physics",
+        "Deformer_TwinTails_Physics"
+      ]
+    },
+    "Deformer_Head_XY": {
+      "children": [
+        "Deformer_Face_Base",
+        "Deformer_Eyes_Left",
+        "Deformer_Eyes_Right",
+        "Deformer_Brows",
+        "Deformer_Mouth",
+        "Deformer_Hair_Side_L",
+        "Deformer_Hair_Side_R",
+        "Deformer_Hair_Front_Bangs"
+      ]
+    }
+  },
+  "physics_chains": [
+    { "name": "FrontBangs", "inputs": ["ParamAngleX", "ParamAngleZ"], "output": "ParamHairFront", "pendulums": 2 },
+    { "name": "SideLocks", "inputs": ["ParamAngleX", "ParamAngleZ", "ParamBodyAngleX"], "output": "ParamHairSide", "pendulums": 2 },
+    { "name": "TwinTailsAndBackHair", "inputs": ["ParamAngleX", "ParamAngleY", "ParamAngleZ"], "output": "ParamHairBack", "pendulums": 3 },
+    { "name": "CrossbodyStrap", "inputs": ["ParamBodyAngleX", "ParamBreath"], "output": "ParamAccessoryStrap", "pendulums": 1 }
+  ]
+}

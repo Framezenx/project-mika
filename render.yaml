@@ -1,0 +1,34 @@
+# PROJECT MIKA — One-Click Render Cloud Backend Blueprint
+# Connect your GitHub repo on https://render.com -> New -> Blueprint
+# Render will automatically create the server and ask you ONLY for GEMINI_API_KEY.
+
+services:
+  - type: web
+    name: mika-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: TTS_PROVIDER
+        value: gemini
+      - key: GEMINI_TTS_MODEL
+        value: gemini-3.8-flash-tts
+      - key: GEMINI_TTS_VOICE
+        value: Leda
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        value: https://localhost,capacitor://localhost,http://localhost,http://localhost:5173

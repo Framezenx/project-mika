@@ -1,0 +1,25 @@
+{
+  "name": "project-mika",
+  "private": true,
+  "version": "0.1.0",
+  "description": "PROJECT MIKA — Milestone 01: 2D Animated AI Companion Foundation (Live2D Cubism-ready + Interim 2D Puppet Renderer)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:init": "npx cap add android && npm run android:sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

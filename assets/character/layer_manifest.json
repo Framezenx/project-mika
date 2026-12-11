@@ -1,0 +1,369 @@
+{
+  "character": "MIKA",
+  "canvas_width": 736,
+  "canvas_height": 1226,
+  "layer_count": 24,
+  "source_reference": "assets/character/mika-full-transparent.png",
+  "layers_bottom_to_top": [
+    {
+      "name": "01_legs_socks",
+      "file": "assets/character/parts/01_legs_socks.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 84308,
+      "bbox_xyxy": [
+        184,
+        797,
+        552,
+        1213
+      ],
+      "method": "masked_cutout",
+      "notes": "Lower legs and striped white socks below skirt hem; cropped at mid-calf per original reference."
+    },
+    {
+      "name": "02_skirt",
+      "file": "assets/character/parts/02_skirt.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 78237,
+      "bbox_xyxy": [
+        199,
+        582,
+        552,
+        885
+      ],
+      "method": "masked_cutout",
+      "notes": "Dark charcoal plaid pleated skirt with waistband separated."
+    },
+    {
+      "name": "03_waistband",
+      "file": "assets/character/parts/03_waistband.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 8325,
+      "bbox_xyxy": [
+        291,
+        562,
+        475,
+        606
+      ],
+      "method": "masked_cutout",
+      "notes": "Black waist belt and metallic buckle above skirt pleats."
+    },
+    {
+      "name": "04_arm_right_sleeve",
+      "file": "assets/character/parts/04_arm_right_sleeve.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 20085,
+      "bbox_xyxy": [
+        464,
+        405,
+        598,
+        814
+      ],
+      "method": "masked_cutout",
+      "notes": "Viewer-right oversized white sweater sleeve behind torso contour."
+    },
+    {
+      "name": "05_hand_right",
+      "file": "assets/character/parts/05_hand_right.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 4130,
+      "bbox_xyxy": [
+        543,
+        764,
+        612,
+        856
+      ],
+      "method": "masked_cutout",
+      "notes": "Viewer-right relaxed open hand with wrist overlap under cuff."
+    },
+    {
+      "name": "08_crossbody_strap",
+      "file": "assets/character/parts/08_crossbody_strap.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 5080,
+      "bbox_xyxy": [
+        285,
+        318,
+        431,
+        588
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Black crossbody strap and buckle isolated from sweater chest."
+    },
+    {
+      "name": "07_collar_vneck",
+      "file": "assets/character/parts/07_collar_vneck.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 9393,
+      "bbox_xyxy": [
+        250,
+        325,
+        423,
+        447
+      ],
+      "method": "reconstructed_inpaint",
+      "notes": "Oversized V-neck ribbed collar with strap region reconstructed."
+    },
+    {
+      "name": "06_torso_sweater",
+      "file": "assets/character/parts/06_torso_sweater.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 61468,
+      "bbox_xyxy": [
+        210,
+        337,
+        506,
+        601
+      ],
+      "method": "reconstructed_inpaint",
+      "notes": "Sweater torso with pixels behind crossbody strap reconstructed via Telea inpainting."
+    },
+    {
+      "name": "09_arm_left_sleeve",
+      "file": "assets/character/parts/09_arm_left_sleeve.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 39820,
+      "bbox_xyxy": [
+        137,
+        374,
+        286,
+        832
+      ],
+      "method": "masked_cutout",
+      "notes": "Viewer-left oversized white sweater sleeve with shoulder cap."
+    },
+    {
+      "name": "10_hand_left",
+      "file": "assets/character/parts/10_hand_left.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 3709,
+      "bbox_xyxy": [
+        144,
+        793,
+        207,
+        887
+      ],
+      "method": "masked_cutout",
+      "notes": "Viewer-left relaxed open hand with wrist overlap under cuff."
+    },
+    {
+      "name": "11_neck",
+      "file": "assets/character/parts/11_neck.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 17560,
+      "bbox_xyxy": [
+        276,
+        254,
+        401,
+        405
+      ],
+      "method": "reconstructed_bleed",
+      "notes": "Neck and upper collarbone extended upward behind jawline to prevent gaps on head pitch."
+    },
+    {
+      "name": "13_twin_tails",
+      "file": "assets/character/parts/13_twin_tails.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 7086,
+      "bbox_xyxy": [
+        201,
+        251,
+        431,
+        337
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Low left and right twin-tails behind jawline for secondary physics."
+    },
+    {
+      "name": "16_front_bangs",
+      "file": "assets/character/parts/16_front_bangs.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 19380,
+      "bbox_xyxy": [
+        269,
+        45,
+        445,
+        196
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Front forehead bangs separated for independent hair physics."
+    },
+    {
+      "name": "14_side_hair_left",
+      "file": "assets/character/parts/14_side_hair_left.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 5303,
+      "bbox_xyxy": [
+        250,
+        141,
+        298,
+        300
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Viewer-left cheek-framing hair lock."
+    },
+    {
+      "name": "15_side_hair_right",
+      "file": "assets/character/parts/15_side_hair_right.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 7201,
+      "bbox_xyxy": [
+        401,
+        141,
+        470,
+        313
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Viewer-right cheek-framing hair lock."
+    },
+    {
+      "name": "12_back_hair",
+      "file": "assets/character/parts/12_back_hair.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 10293,
+      "bbox_xyxy": [
+        195,
+        33,
+        456,
+        349
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Rear dark-brown bob silhouette behind head and ears."
+    },
+    {
+      "name": "17_face_base",
+      "file": "assets/character/parts/17_face_base.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 29630,
+      "bbox_xyxy": [
+        243,
+        129,
+        442,
+        303
+      ],
+      "method": "reconstructed_inpaint",
+      "notes": "Face contour with eye, brow, and mouth regions reconstructed to clean skin via Telea inpainting."
+    },
+    {
+      "name": "18_blush",
+      "file": "assets/character/parts/18_blush.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 1539,
+      "bbox_xyxy": [
+        291,
+        208,
+        416,
+        243
+      ],
+      "method": "procedural_matching_palette",
+      "notes": "Independent cheek blush gradient matched to Mika's rosy tint (#ff8da6)."
+    },
+    {
+      "name": "19_nose",
+      "file": "assets/character/parts/19_nose.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 145,
+      "bbox_xyxy": [
+        362,
+        216,
+        374,
+        230
+      ],
+      "method": "masked_cutout",
+      "notes": "Subtle anime nose highlight and point."
+    },
+    {
+      "name": "20_mouth_interior",
+      "file": "assets/character/parts/20_mouth_interior.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 959,
+      "bbox_xyxy": [
+        334,
+        238,
+        370,
+        270
+      ],
+      "method": "masked_cutout",
+      "notes": "Smiling open mouth cavity and lip outline."
+    },
+    {
+      "name": "21_eye_left_base",
+      "file": "assets/character/parts/21_eye_left_base.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 1650,
+      "bbox_xyxy": [
+        294,
+        170,
+        342,
+        212
+      ],
+      "method": "masked_cutout",
+      "notes": "Viewer-left purple eye (iris, sclera, eyelashes)."
+    },
+    {
+      "name": "22_eye_right_base",
+      "file": "assets/character/parts/22_eye_right_base.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 1385,
+      "bbox_xyxy": [
+        377,
+        181,
+        417,
+        223
+      ],
+      "method": "masked_cutout",
+      "notes": "Viewer-right purple eye (iris, sclera, eyelashes)."
+    },
+    {
+      "name": "23_eye_highlights",
+      "file": "assets/character/parts/23_eye_highlights.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 552,
+      "bbox_xyxy": [
+        295,
+        171,
+        416,
+        219
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Floating white eye specular highlights separated for physics jiggle."
+    },
+    {
+      "name": "24_eyebrows",
+      "file": "assets/character/parts/24_eyebrows.png",
+      "width": 736,
+      "height": 1226,
+      "non_transparent_pixels": 999,
+      "bbox_xyxy": [
+        290,
+        143,
+        421,
+        176
+      ],
+      "method": "color_assisted_cutout",
+      "notes": "Left and right eyebrow line art."
+    }
+  ]
+}

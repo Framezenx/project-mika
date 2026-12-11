@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MIKA</string>
+    <string name="title_activity_main">MIKA</string>
+    <string name="package_name">com.projectmika.companion</string>
+    <string name="custom_url_scheme">com.projectmika.companion</string>
+    <string name="mika_accessibility_desc">Allows MIKA to open apps, read on-screen text, tap buttons, scroll, and type when you ask her to control your screen.</string>
+</resources>
